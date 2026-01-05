@@ -1,0 +1,5 @@
+com\uce\config\MailProps.class
+com\uce\usercases\EmailUserCase$1.class
+com\uce\usercases\EmailUserCase.class
+com\uce\config\MailConfig.class
+com\uce\services\EmailService.class

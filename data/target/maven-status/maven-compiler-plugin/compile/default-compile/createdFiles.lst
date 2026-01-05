@@ -1,0 +1,10 @@
+com\uce\persistence\entities\UsuarioEntity$UsuarioEntityBuilder.class
+com\uce\persistence\dbconfig\JpaUtil.class
+com\uce\persistence\repositories\UsuarioRepository.class
+com\uce\persistence\repositories\ReservaRepository.class
+com\uce\persistence\entities\UsuarioEntity.class
+com\uce\transaction\ReservaTransaction.class
+com\uce\persistence\query\ReservaQueryService.class
+com\uce\persistence\entities\ReservaEntity$ReservaEntityBuilder.class
+com\uce\persistence\entities\ReservaEntity.class
+com\uce\persistence\repositories\GenericRepository.class

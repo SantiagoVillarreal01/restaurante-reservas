@@ -1,0 +1,3 @@
+com\uce\usercases\MakeReservationUserCase.class
+com\uce\util\UUIDGenerator.class
+com\uce\services\MakeReservationService.class

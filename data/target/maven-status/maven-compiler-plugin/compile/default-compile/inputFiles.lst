@@ -1,0 +1,8 @@
+C:\Users\Santiago Villarreal\Documents\Septimo Semestre\RestauranteProyecto\reservas\data\src\main\java\com\uce\persistence\dbconfig\JpaUtil.java
+C:\Users\Santiago Villarreal\Documents\Septimo Semestre\RestauranteProyecto\reservas\data\src\main\java\com\uce\persistence\entities\ReservaEntity.java
+C:\Users\Santiago Villarreal\Documents\Septimo Semestre\RestauranteProyecto\reservas\data\src\main\java\com\uce\persistence\entities\UsuarioEntity.java
+C:\Users\Santiago Villarreal\Documents\Septimo Semestre\RestauranteProyecto\reservas\data\src\main\java\com\uce\persistence\query\ReservaQueryService.java
+C:\Users\Santiago Villarreal\Documents\Septimo Semestre\RestauranteProyecto\reservas\data\src\main\java\com\uce\persistence\repositories\GenericRepository.java
+C:\Users\Santiago Villarreal\Documents\Septimo Semestre\RestauranteProyecto\reservas\data\src\main\java\com\uce\persistence\repositories\ReservaRepository.java
+C:\Users\Santiago Villarreal\Documents\Septimo Semestre\RestauranteProyecto\reservas\data\src\main\java\com\uce\persistence\repositories\UsuarioRepository.java
+C:\Users\Santiago Villarreal\Documents\Septimo Semestre\RestauranteProyecto\reservas\data\src\main\java\com\uce\transaction\ReservaTransaction.java
