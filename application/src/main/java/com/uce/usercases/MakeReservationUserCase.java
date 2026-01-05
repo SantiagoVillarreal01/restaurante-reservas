@@ -64,13 +64,13 @@ public class MakeReservationUserCase {
                 .build();
 
         transactionService.crearReservaConUsuario(usuario, reserva);
-    /* 
+    /* */
         try {
               emailService.sendEmail(email, reserva.getReservaId());
           } catch (Exception e) {
             System.err.println("Reserva creada, pero el correo falló");
         }
-    */
+    
 
         return reserva.getReservaId();
     }

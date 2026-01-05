@@ -22,7 +22,7 @@ public class RestaurantPolicy {
     }
 
     public String password() {
-        return "0987209872";
+        return System.getenv("EMAIL_PASS");
     }
 
 }
