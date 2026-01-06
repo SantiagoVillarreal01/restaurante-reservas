@@ -22,7 +22,7 @@ public class RestaurantPolicy {
     }
 
     public String password() {
-        return "rlco rglz oqbu zcqe";
+        return "rlcorglzoqbuzcqe";
     }
 
 }
